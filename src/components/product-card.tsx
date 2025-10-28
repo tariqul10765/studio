@@ -32,36 +32,33 @@ export default function ProductCard({ product }: ProductCardProps) {
   };
 
   return (
-    <Link href={`/product/${product.id}`} className="group">
-      <Card className="h-full flex flex-col overflow-hidden transition-all duration-300 hover:shadow-xl hover:-translate-y-1">
-        <CardHeader className="p-0">
-          <div className="relative aspect-[3/4] w-full overflow-hidden">
-            <Image
-              src={product.image.src}
-              alt={product.image.alt}
-              fill
-              className="object-cover transition-transform duration-300 group-hover:scale-105"
-              sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
-              data-ai-hint={product.image.hint}
-            />
-          </div>
-        </CardHeader>
-        <CardContent className="p-4 flex-1">
-          <CardTitle className="text-lg font-medium font-headline leading-tight">
+    <Link href={`/product/${product.id}`} className="group contents">
+      <Card className="overflow-hidden relative h-full">
+        <div className="relative aspect-[3/4] w-full">
+          <Image
+            src={product.image.src}
+            alt={product.image.alt}
+            fill
+            className="object-cover transition-transform duration-300 group-hover:scale-105"
+            sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+            data-ai-hint={product.image.hint}
+          />
+        </div>
+        <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/40 to-transparent" />
+        <div className="absolute inset-0 flex flex-col justify-end p-6 text-white">
+          <CardTitle className="text-xl font-bold font-headline leading-tight [text-shadow:_1px_1px_2px_rgb(0_0_0_/_50%)]">
             {product.name}
           </CardTitle>
-          <CardDescription className="mt-2 text-sm">
-            {product.description}
-          </CardDescription>
-        </CardContent>
-        <CardFooter className="p-4 pt-0 flex justify-between items-center">
-          <p className="font-semibold text-lg">
-            ${product.price.toFixed(2)}
-          </p>
-          <Button onClick={handleAddToCart} variant="secondary">
-            Add to Cart
-          </Button>
-        </CardFooter>
+          <div className="opacity-0 group-hover:opacity-100 transition-opacity duration-300 pt-2">
+            <p className="text-lg font-semibold">${product.price.toFixed(2)}</p>
+            <Button
+              onClick={handleAddToCart}
+              className="mt-4 w-full bg-white text-black hover:bg-white/90"
+            >
+              Add to Cart
+            </Button>
+          </div>
+        </div>
       </Card>
     </Link>
   );
