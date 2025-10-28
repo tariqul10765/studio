@@ -73,15 +73,16 @@ function CartItem({ item }) {
 export default function CartSheet() {
   const [isMounted, setIsMounted] = useState(false);
   const { items } = useCartStore();
+
+  useEffect(() => {
+    setIsMounted(true);
+  }, []);
+
   const itemCount = items.reduce((total, item) => total + item.quantity, 0);
   const subtotal = items.reduce(
     (total, item) => total + item.product.price * item.quantity,
     0
   );
-
-  useEffect(() => {
-    setIsMounted(true);
-  }, []);
 
   if (!isMounted) {
     return (
