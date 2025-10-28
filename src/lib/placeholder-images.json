@@ -1,3 +1,76 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "product-1",
+      "description": "A stylish trench coat in beige.",
+      "imageUrl": "https://images.unsplash.com/photo-1663343683182-70885ae0a792?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHx0cmVuY2glMjBjb2F0fGVufDB8fHx8MTc2MTY1MDQ1MHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "trench coat"
+    },
+    {
+      "id": "product-2",
+      "description": "A classic white linen shirt.",
+      "imageUrl": "https://images.unsplash.com/photo-1651895884377-5f631be84282?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxsaW5lbiUyMHNoaXJ0fGVufDB8fHx8MTc2MTYyMjQwMnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "linen shirt"
+    },
+    {
+      "id": "product-3",
+      "description": "High-waisted dark wash denim jeans.",
+      "imageUrl": "https://images.unsplash.com/photo-1560243563-062bfc001d68?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxkZW5pbSUyMGplYW5zfGVufDB8fHx8MTc2MTY1NTE5NXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "denim jeans"
+    },
+    {
+      "id": "product-4",
+      "description": "A pair of elegant leather loafers.",
+      "imageUrl": "https://images.unsplash.com/photo-1760616172899-0681b97a2de3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxsZWF0aGVyJTIwbG9hZmVyc3xlbnwwfHx8fDE3NjE2NzM3ODd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "leather loafers"
+    },
+    {
+      "id": "product-5",
+      "description": "A soft cashmere sweater in a neutral color.",
+      "imageUrl": "https://images.unsplash.com/photo-1677847208228-fe3c52feb441?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxjYXNobWVyZSUyMHN3ZWF0ZXJ8ZW58MHx8fHwxNzYxNjQ1NDEzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cashmere sweater"
+    },
+    {
+      "id": "product-6",
+      "description": "A silk midi skirt with a subtle floral pattern.",
+      "imageUrl": "https://images.unsplash.com/photo-1719059821311-f2bfafcdcba2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxzaWxrJTIwc2tpcnR8ZW58MHx8fHwxNzYxNjYxNDU2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "silk skirt"
+    },
+    {
+      "id": "product-7",
+      "description": "A structured leather tote bag.",
+      "imageUrl": "https://images.unsplash.com/photo-1621466550398-ac8062907657?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHx0b3RlJTIwYmFnfGVufDB8fHx8MTc2MTU5OTgzNHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "tote bag"
+    },
+    {
+      "id": "product-8",
+      "description": "A tailored single-breasted blazer in black.",
+      "imageUrl": "https://images.unsplash.com/photo-1701450706884-9cd56416ac6c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxibGFjayUyMGJsYXplcnxlbnwwfHx8fDE3NjE2Njg1OTN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "black blazer"
+    },
+    {
+      "id": "product-9",
+      "description": "A simple gold pendant necklace.",
+      "imageUrl": "https://images.unsplash.com/photo-1620656798579-1984d9e87df7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxnb2xkJTIwbmVja2xhY2V8ZW58MHx8fHwxNzYxNTg4MjE5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "gold necklace"
+    },
+    {
+      "id": "product-10",
+      "description": "Stylish sunglasses with a tortoise shell frame.",
+      "imageUrl": "https://images.unsplash.com/photo-1680789526828-6b569b850083?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8c3VuZ2xhc3NlcyUyMHRvcnRvaXNlfGVufDB8fHx8MTc2MTY3Mzc4N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "sunglasses tortoise"
+    },
+    {
+      "id": "product-11",
+      "description": "A versatile cotton t-shirt in grey.",
+      "imageUrl": "https://images.unsplash.com/photo-1632195217465-4f334314762f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxjb3R0b24lMjB0LXNoaXJ0fGVufDB8fHx8MTc2MTYxNzE3MXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cotton t-shirt"
+    },
+    {
+      "id": "product-12",
+      "description": "Comfortable and chic wide-leg trousers.",
+      "imageUrl": "https://images.unsplash.com/photo-1619470148547-0adbfc64b595?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHx3aWRlJTIwdHJvdXNlcnN8ZW58MHx8fHwxNzYxNjUzMjU1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "wide trousers"
+    }
+  ]
 }
