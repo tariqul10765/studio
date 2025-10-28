@@ -11,6 +11,13 @@ type ProductPageProps = {
   };
 };
 
+export function generateStaticParams() {
+  const products = getProducts();
+  return products.map((product) => ({
+    id: product.id,
+  }));
+}
+
 export default function ProductPage({ params }: ProductPageProps) {
   const product = getProduct(params.id);
   const allProducts = getProducts();
