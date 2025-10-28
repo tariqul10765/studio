@@ -1,3 +1,4 @@
+
 import { notFound } from 'next/navigation';
 import { getProduct, getProducts } from '@/lib/products';
 import AddToCartWrapper from '@/components/add-to-cart-wrapper';
@@ -20,9 +21,11 @@ export default function ProductPage({ params }: ProductPageProps) {
 
   return (
     <div className="container mx-auto px-4 sm:px-6 lg:px-8 py-12">
-      <div className="grid md:grid-cols-2 gap-12 items-start">
-        <ImageZoom src={product.image.src} alt={product.image.alt} />
-        <div className="space-y-6">
+      <div className="grid md:grid-cols-5 gap-12 items-start">
+        <div className="md:col-span-2">
+          <ImageZoom src={product.image.src} alt={product.image.alt} />
+        </div>
+        <div className="md:col-span-3 space-y-6">
           <h1 className="text-3xl md:text-4xl font-bold tracking-tight font-headline">
             {product.name}
           </h1>
