@@ -1,8 +1,8 @@
-import Image from 'next/image';
 import { notFound } from 'next/navigation';
 import { getProduct, getProducts } from '@/lib/products';
 import AddToCartWrapper from '@/components/add-to-cart-wrapper';
 import ProductRecommendations from '@/components/product-recommendations';
+import ImageZoom from '@/components/image-zoom';
 
 type ProductPageProps = {
   params: {
@@ -21,17 +21,7 @@ export default function ProductPage({ params }: ProductPageProps) {
   return (
     <div className="container mx-auto px-4 sm:px-6 lg:px-8 py-12">
       <div className="grid md:grid-cols-2 gap-12 items-start">
-        <div className="relative aspect-[3/4] w-full overflow-hidden rounded-lg shadow-lg">
-          <Image
-            src={product.image.src}
-            alt={product.image.alt}
-            fill
-            className="object-cover"
-            sizes="(max-width: 768px) 100vw, 50vw"
-            priority
-            data-ai-hint={product.image.hint}
-          />
-        </div>
+        <ImageZoom src={product.image.src} alt={product.image.alt} />
         <div className="space-y-6">
           <h1 className="text-3xl md:text-4xl font-bold tracking-tight font-headline">
             {product.name}
