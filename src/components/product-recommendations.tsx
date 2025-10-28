@@ -6,23 +6,27 @@ import { useHistoryStore } from '@/store/history-store';
 import type { Product } from '@/lib/products';
 import ProductCard from './product-card';
 import { Skeleton } from './ui/skeleton';
+import { getProducts } from '@/lib/products';
 
 type ProductRecommendationsProps = {
   currentProductId: string;
-  allProducts: Product[];
 };
 
 export default function ProductRecommendations({
   currentProductId,
-  allProducts,
 }: ProductRecommendationsProps) {
   const { viewedProductIds } = useHistoryStore();
   const [recommendedProducts, setRecommendedProducts] = useState<Product[]>([]);
   const [isLoading, setIsLoading] = useState(true);
+  const [allProducts, setAllProducts] = useState<Product[]>([]);
+
+  useEffect(() => {
+    setAllProducts(getProducts());
+  }, []);
 
   useEffect(() => {
     async function fetchRecommendations() {
-      if (viewedProductIds.length === 0) {
+      if (viewedProductIds.length === 0 || allProducts.length === 0) {
         setRecommendedProducts([]);
         setIsLoading(false);
         return;

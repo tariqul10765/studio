@@ -20,7 +20,6 @@ export function generateStaticParams() {
 
 export default function ProductPage({ params }: ProductPageProps) {
   const product = getProduct(params.id);
-  const allProducts = getProducts();
 
   if (!product) {
     notFound();
@@ -49,7 +48,6 @@ export default function ProductPage({ params }: ProductPageProps) {
       <div className="mt-24">
         <ProductRecommendations
           currentProductId={product.id}
-          allProducts={allProducts}
         />
       </div>
     </div>
