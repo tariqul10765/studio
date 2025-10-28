@@ -18,19 +18,22 @@ export default function ProductRecommendations({
   const { viewedProductIds } = useHistoryStore();
   const [recommendedProducts, setRecommendedProducts] = useState<Product[]>([]);
   const [isLoading, setIsLoading] = useState(true);
-  const [allProducts, setAllProducts] = useState<Product[]>([]);
+  const [isReady, setIsReady] = useState(false);
+  const allProducts = useMemo(() => getProducts(), []);
 
   useEffect(() => {
-    setAllProducts(getProducts());
+    // Ensure this runs only on the client where localStorage is available
+    setIsReady(true);
   }, []);
 
   useEffect(() => {
     async function fetchRecommendations() {
-      if (viewedProductIds.length === 0 || allProducts.length === 0) {
-        setRecommendedProducts([]);
+      // Don't run until the component is mounted and ready
+      if (!isReady || viewedProductIds.length === 0 || allProducts.length === 0) {
         setIsLoading(false);
         return;
       }
+      
       setIsLoading(true);
       try {
         const result = await recommendProducts({
@@ -57,7 +60,7 @@ export default function ProductRecommendations({
     }
 
     fetchRecommendations();
-  }, [viewedProductIds, currentProductId, allProducts]);
+  }, [isReady, viewedProductIds, currentProductId, allProducts]);
 
   const hasRecommendations = useMemo(() => recommendedProducts.length > 0, [recommendedProducts]);
 
