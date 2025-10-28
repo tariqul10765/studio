@@ -2,7 +2,8 @@
 
 import { useForm } from 'react-hook-form';
 import { zodResolver } from '@hookform/resolvers/zod';
-import { orderSchema, submitOrder, type OrderDetails } from '@/actions/order-actions';
+import { submitOrder } from '@/actions/order-actions';
+import { orderSchema, type OrderDetails } from '@/lib/schema/order';
 import { Button } from '@/components/ui/button';
 import {
   Form,
