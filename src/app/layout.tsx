@@ -22,7 +22,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className={cn('h-full', inter.variable)}>
+    <html lang="en" className={cn('h-full', inter.variable)} suppressHydrationWarning>
       <body className={cn('font-body antialiased flex flex-col min-h-svh')}>
         <Header />
         <main className="flex-1">{children}</main>
