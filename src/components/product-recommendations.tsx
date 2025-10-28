@@ -23,6 +23,7 @@ export default function ProductRecommendations({
   useEffect(() => {
     async function fetchRecommendations() {
       if (viewedProductIds.length === 0) {
+        setRecommendedProducts([]);
         setIsLoading(false);
         return;
       }
@@ -40,9 +41,12 @@ export default function ProductRecommendations({
             .filter((p) => p.id !== currentProductId)
             .slice(0, 4);
           setRecommendedProducts(products);
+        } else {
+          setRecommendedProducts([]);
         }
       } catch (error) {
         console.error('Failed to fetch product recommendations:', error);
+        setRecommendedProducts([]);
       } finally {
         setIsLoading(false);
       }
